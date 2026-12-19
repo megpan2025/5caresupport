@@ -1,0 +1,27 @@
+{
+  "name": "學中文・識字課程｜5caresupport 五心照護",
+  "short_name": "學中文",
+  "description": "給越南語、印尼語學習者的繁體中文識字課程：注音、拼音、發音、筆順、例句與小測驗。",
+  "lang": "zh-TW",
+  "dir": "ltr",
+  "start_url": "/learn-chinese/hanzi/",
+  "scope": "/learn-chinese/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#2f6f4f",
+  "icons": [
+    {
+      "src": "/learn-chinese/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/learn-chinese/app-icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
