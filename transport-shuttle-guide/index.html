@@ -1816,7 +1816,9 @@ fetch(U+"&t="+Date.now(),{credentials:"same-origin",cache:"no-store"}).then(func
 load();window.addEventListener("pageshow",function(e){if(e.persisted)load()});
 function hook(){if(!window.jQuery)return;jQuery(document.body).on("added_to_cart removed_from_cart wc_fragments_refreshed updated_cart_totals updated_checkout",function(){setTimeout(load,150)})}
 if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",hook)}else{hook()}
-})();</script></body>
+})();</script><script src="/fc-search.js" defer></script>
+<script src="/fc-search.js" defer></script>
+</body>
 </html><!--
 Performance optimized by Redis Object Cache. Learn more: https://wprediscache.com
 
