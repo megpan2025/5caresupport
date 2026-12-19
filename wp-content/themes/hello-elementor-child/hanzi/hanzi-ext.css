@@ -1,0 +1,110 @@
+/* 識字課程擴充樣式：語詞寫字、動畫、TOCFL 頁（字級一律 >=16px） */
+
+/* ---------- 語詞列表：發音 + 寫字兩顆按鈕 ---------- */
+.hz .hz-w__a{grid-area:s;display:flex;align-items:center;gap:8px}
+.hz .hz-words .hz-w__a .hz-say{grid-area:auto}
+.hz button.hz-wbtn{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:6px 12px;border:2px solid #b5532f;border-radius:999px;background:#fff;color:#b5532f;font:inherit;font-size:18px;line-height:1;cursor:pointer;letter-spacing:0;text-transform:none;box-shadow:none}
+.hz button.hz-wbtn:hover,.hz button.hz-wbtn:focus-visible{background:#f8e9e1;color:#8f3f22}
+@media (max-width:480px){.hz .hz-w__a{flex-direction:column;gap:6px}}
+
+/* ---------- 寫字練習視窗 ---------- */
+html.hz-wp-lock{overflow:hidden}
+.hz .hz-wp{position:fixed;top:0;right:0;bottom:0;left:0;z-index:99999;background:rgba(63,46,34,.6);display:flex;align-items:center;justify-content:center;padding:12px;overflow:auto}
+.hz .hz-wp[hidden]{display:none}
+.hz .hz-wp__card{position:relative;background:#fffdf8;border-radius:18px;max-width:560px;width:100%;max-height:100%;overflow:auto;padding:22px 18px 18px;box-shadow:0 12px 40px rgba(0,0,0,.3);outline:none}
+.hz .hz-wp__x{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;border-radius:50%;background:#f1e8da;color:#3f2e22;font-size:20px;cursor:pointer;line-height:1}
+.hz .hz-wp__x:hover,.hz .hz-wp__x:focus-visible{background:#e3d3bb}
+.hz .hz-wp__t{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:0 48px 4px 0}
+.hz .hz-wp__w{font-size:40px;font-family:'Noto Serif TC',serif;color:#b5532f;line-height:1.2}
+.hz .hz-wp__p{font-size:20px;font-weight:700;color:#3f2e22}
+.hz .hz-wp__m{margin:0 0 12px;font-size:16px;color:#5a4636}
+.hz .hz-wp__stage{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:8px 0}
+.hz .hz-wp__box{position:relative;background:#fff;border:2px solid #e0d3bf;border-radius:12px;padding:4px;line-height:0;transition:border-color .2s,box-shadow .2s}
+.hz .hz-wp__box.is-cur{border-color:#b5532f;box-shadow:0 0 0 3px rgba(181,83,47,.2)}
+.hz .hz-wp__box.is-err::after{content:'⚠';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:32px;line-height:1;background:rgba(255,255,255,.85);color:#8f3f22}
+.hz .hz-wp__msg{min-height:1.6em;margin:8px 0;font-size:17px;font-weight:700;color:#3f2e22;text-align:center}
+.hz .hz-wp__acts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.hz .hz-wp__acts .hz-btn{flex:1 1 180px}
+
+/* ---------- TOCFL 說明頁 ---------- */
+.hz .hz-lv{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.hz .hz-lv__c{display:flex;flex-direction:column;gap:4px;background:#fff;border:1px solid #e0d3bf;border-radius:14px;padding:14px 16px}
+.hz .hz-lv__c.is-near{border:2px solid #b5532f;background:#fff8f3}
+.hz .hz-lv__n{font-size:24px;color:#b5532f;line-height:1.2}
+.hz .hz-lv__b{font-size:16px;font-weight:700;color:#3f2e22}
+.hz .hz-lv__v,.hz .hz-lv__e{font-size:16px;color:#5a4636}
+.hz .hz-lv__t{margin-top:4px;font-size:16px;font-weight:700;color:#8f3f22}
+.hz .hz-tlist{margin:12px 0 0;padding-left:1.3em;font-size:17px;line-height:1.7;color:#3f2e22}
+.hz .hz-tlist li{margin-bottom:.6em}
+.hz .hz-sec>.hz-cta{margin:16px 0 0}
+.hz .hz-sec>.hz-cta .hz-btn{width:auto}
+
+/* ---------- 動畫：名詞圖示與例句「偶而」動一下、例句進場 ---------- */
+@keyframes hz-pop{0%{transform:scale(1) rotate(0)}22%{transform:scale(1.28) rotate(-9deg)}45%{transform:scale(1.18) rotate(8deg)}70%{transform:scale(1.22) rotate(-4deg)}100%{transform:scale(1) rotate(0)}}
+@keyframes hz-nod{0%,100%{transform:none;box-shadow:none}35%{transform:translateY(-3px);box-shadow:0 8px 18px rgba(181,83,47,.18)}}
+.hz .hz-pop{animation:hz-pop 1.2s ease-in-out 1}
+.hz .hz-ex.hz-pop{animation:hz-nod 1.2s ease-in-out 1}
+.hz .hz-ex.hz-pre>p{opacity:0;transform:translateY(10px)}
+.hz .hz-ex.hz-pre.hz-in>p{opacity:1;transform:none;transition:opacity .5s ease,transform .5s ease}
+.hz .hz-ex.hz-pre.hz-in>p:nth-child(2){transition-delay:.35s}
+.hz .hz-ex.hz-pre.hz-in>p:nth-child(3){transition-delay:.7s}
+
+/* ---------- 語詞小考 ---------- */
+.hz .hz-q__sub{margin:0 0 8px;font-size:20px;font-weight:700;color:#5a4636;text-align:center}
+.hz button.hz-wbtn--q{margin:4px auto 10px;display:flex;font-weight:700}
+.hz .hz-modes{display:flex;flex-wrap:wrap;gap:8px}
+.hz .hz-modes button{min-height:44px}
+.hz .hz-dglink{margin:20px 0 8px}
+.hz .hz-dglink .hz-btn{width:auto;min-height:44px;font-size:17px}
+
+/* ---------- 雙人短對話 ---------- */
+.hz .hz-jump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px;padding:0}
+.hz .hz-jump a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 14px;border:2px solid #e0d3bf;border-radius:999px;background:#fff;color:#3f2e22;font-size:16px;font-weight:700;text-decoration:none}
+.hz .hz-jump a:hover,.hz .hz-jump a:focus-visible{border-color:#b5532f;color:#b5532f}
+.hz .hz-dgu{scroll-margin-top:80px}
+.hz .hz-dg{margin:18px 0 0;padding:16px 14px 18px;background:#fffdf8;border:1px solid #e0d3bf;border-radius:18px}
+.hz .hz-dg__h{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px}
+.hz .hz-dg__h h3{margin:0;font-size:22px;line-height:1.35;color:#3f2e22}
+.hz .hz-dg__h h3 small{display:block;font-size:16px;font-weight:400;color:#5a4636}
+.hz .hz-dg__acts{display:flex;flex-wrap:wrap;gap:8px}
+.hz .hz-dg__acts .hz-btn{width:auto;min-height:44px;font-size:16px}
+.hz .hz-dg__off{display:none}
+.hz .hz-dg [aria-pressed="true"] .hz-dg__on{display:none}
+.hz .hz-dg [aria-pressed="true"] .hz-dg__off{display:inline}
+.hz .hz-dg__l{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.hz .hz-dgb{display:flex;align-items:flex-start;gap:10px;max-width:94%;margin:0;padding:0}
+.hz .hz-dgb--b{flex-direction:row-reverse;align-self:flex-end}
+.hz .hz-dgb__who{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;width:84px;text-align:center}
+.hz .hz-dgb__e{font-size:34px;line-height:1.2;display:inline-block}
+.hz .hz-dgb__who small{font-size:16px;line-height:1.3;color:#5a4636}
+.hz .hz-dgb__bub{position:relative;flex:1 1 auto;min-width:0;padding:10px 14px;border:2px solid #e0d3bf;border-radius:16px;background:#fff;transition:border-color .25s,background .25s,box-shadow .25s}
+.hz .hz-dgb--a .hz-dgb__bub{border-top-left-radius:4px}
+.hz .hz-dgb--b .hz-dgb__bub{border-top-right-radius:4px;background:#f6f1e4}
+.hz .hz-dgb__bub p{margin:0}
+.hz .hz-dgb__zh{font-size:22px;line-height:1.5;font-family:'Noto Serif TC',serif;color:#3f2e22}
+.hz .hz-dgb__py{margin-top:2px;font-size:17px;color:#8f3f22}
+.hz .hz-dgb__tr{margin-top:4px;font-size:17px;color:#3f2e22}
+.hz .hz-dg.is-hide-tr .hz-dgb__tr{display:none}
+.hz .hz-dgb.is-say .hz-dgb__bub{border-color:#b5532f;background:#fff4ec;box-shadow:0 6px 16px rgba(181,83,47,.2)}
+.hz .hz-dgb.is-say .hz-dgb__e{animation:hz-talk .6s ease-in-out infinite}
+@keyframes hz-talk{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-4px) scale(1.12)}}
+.hz .hz-dgb__bub.hz-pop{animation:hz-nod 1.2s ease-in-out 1}
+.hz .hz-dgb.hz-pre{opacity:0;transform:translateY(14px)}
+.hz .hz-dgb.hz-pre.hz-in{opacity:1;transform:none;transition:opacity .5s ease,transform .5s ease}
+.hz .hz-dgb.hz-pre.hz-in:nth-child(2){transition-delay:.15s}
+.hz .hz-dgb.hz-pre.hz-in:nth-child(3){transition-delay:.3s}
+.hz .hz-dgb.hz-pre.hz-in:nth-child(4){transition-delay:.45s}
+@media (max-width:600px){
+.hz .hz-dgb{max-width:100%;gap:6px}
+.hz .hz-dgb__who{width:64px}
+.hz .hz-dgb__e{font-size:28px}
+.hz .hz-dgb__zh{font-size:20px}
+.hz .hz-dg{padding:14px 10px 16px}
+}
+
+@media (prefers-reduced-motion:reduce){
+.hz .hz-pop,.hz .hz-ex.hz-pop,.hz .hz-dgb__bub.hz-pop{animation:none}
+.hz .hz-ex.hz-pre>p{opacity:1!important;transform:none!important;transition:none!important}
+.hz .hz-dgb.hz-pre{opacity:1!important;transform:none!important;transition:none!important}
+.hz .hz-dgb.is-say .hz-dgb__e{animation:none}
+}

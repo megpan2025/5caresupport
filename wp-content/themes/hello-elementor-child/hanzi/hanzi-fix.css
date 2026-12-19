@@ -1,0 +1,46 @@
+.hz a.hz-btn,.hz button.hz-btn,.hz button.hz-say,.hz button.hz-opt,.hz .hz-modes button,.hz .hz-pn a{font-family:inherit;letter-spacing:0;text-transform:none;box-shadow:none}
+.hz a.hz-btn,.hz button.hz-btn{background:#fff;color:#8f3f22;border:2px solid #b5532f}
+.hz a.hz-btn:hover,.hz button.hz-btn:hover,.hz a.hz-btn:focus-visible,.hz button.hz-btn:focus-visible{background:#f1e8da;color:#8f3f22}
+.hz a.hz-btn--main,.hz button.hz-btn--main{background:#b5532f;color:#fff;border-color:#b5532f}
+.hz a.hz-btn--main:hover,.hz button.hz-btn--main:hover,.hz a.hz-btn--main:focus-visible,.hz button.hz-btn--main:focus-visible{background:#8f3f22;color:#fff;border-color:#8f3f22}
+.hz button.hz-btn:disabled{opacity:.45;cursor:not-allowed}
+.hz button.hz-done[aria-pressed=true]{background:#5f6f32;border-color:#5f6f32;color:#fff}
+.hz button.hz-say{background:#fff;color:#5f6f32;border:2px solid #5f6f32;font-size:18px}
+.hz button.hz-say:hover{background:#f4f6ea;color:#5f6f32}
+.hz button.hz-say.is-on{background:#5f6f32;color:#fff}
+.hz button.hz-opt{background:#fff;color:#3f2e22;border:2px solid #e0d3bf;font-size:20px;font-weight:600;text-align:center}
+.hz button.hz-opt:hover:not(:disabled){background:#fff;border-color:#b5532f;color:#3f2e22}
+.hz button.hz-opt.is-ok{background:#e6efd2;border-color:#5f6f32;color:#3f2e22}
+.hz button.hz-opt.is-bad{background:#f8dcd2;border-color:#8f3f22;color:#3f2e22}
+.hz button.hz-opt:disabled{opacity:1;cursor:default}
+.hz .hz-match button.hz-opt.is-pick{background:#f1e8da;border-color:#b5532f}
+.hz .hz-modes button{background:#fff;color:#3f2e22;border:2px solid #e0d3bf}
+.hz .hz-modes button[aria-selected=true]{background:#b5532f;color:#fff;border-color:#b5532f}
+.hz .hz-pn a{color:#3f2e22}
+.hz .hz-pn a:hover{color:#8f3f22}
+.hz a.hz-card{color:#3f2e22}
+.hz .hz-path li a{color:#3f2e22}
+.hz dd.hz-zy{display:block;border:0;padding:0;background:none;font-size:24px;letter-spacing:.08em;line-height:1.5}
+.hz .hz-tip{color:#3f2e22}
+.hz select{color:#3f2e22}
+
+/* 圖示 */
+.hz .hz-card__i{display:block;font-size:34px;line-height:1.2;margin-bottom:2px}
+.hz .hz-card:hover .hz-card__i{transform:scale(1.15)}
+.hz .hz-card__i{transition:transform .2s}
+.hz .hz-pic{display:flex;align-items:center;gap:16px;background:#fff;border:2px dashed #e0b65e;border-radius:16px;padding:12px 18px;margin:0 0 16px;max-width:100%}
+.hz .hz-pic__e{font-size:64px;line-height:1;flex:none}
+.hz .hz-pic__t{display:flex;flex-direction:column;min-width:0}
+.hz .hz-pic__t small{font-size:15px;color:#5f6f32;font-weight:700}
+.hz .hz-pic__t b{font-size:22px;color:#3f2e22;line-height:1.3}
+.hz .hz-words li.has-ic{grid-template-columns:auto auto 1fr auto;grid-template-areas:'i c p s' 'i c v s'}
+.hz .hz-w__i{grid-area:i;font-size:34px;line-height:1}
+.hz .hz-flash__i{font-size:72px;line-height:1.1}
+@media (max-width:767px){.hz .hz-pic__e{font-size:52px}.hz .hz-pic__t b{font-size:20px}}
+
+/* 語言列：手機不被切掉 */
+@media (max-width:767px){
+.hz .hz-lang{display:flex;gap:8px;width:100%;box-sizing:border-box;padding:8px 10px;overflow:hidden}
+.hz .hz-lang>*:not(.hz-lang__b){display:none}
+.hz .hz-lang .hz-lang__b{flex:1 1 0;min-width:0;width:auto;padding:10px 6px;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+}
