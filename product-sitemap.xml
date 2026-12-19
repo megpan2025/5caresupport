@@ -1,55 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="/main-sitemap.xsl"?>
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
-		<loc>/shop/</loc>
+		<loc>https://5caresupport.pages.dev/shop/</loc>
 		<lastmod>2026-11-20T06:17:38+00:00</lastmod>
 	</url>
 	<url>
-		<loc>/product/訂金/</loc>
+		<loc>https://5caresupport.pages.dev/product/訂金/</loc>
 		<lastmod>2026-11-20T06:17:38+00:00</lastmod>
 	</url>
 	<url>
-		<loc>/product/服務諮詢/</loc>
+		<loc>https://5caresupport.pages.dev/product/服務諮詢/</loc>
 		<lastmod>2026-11-20T06:17:29+00:00</lastmod>
 	</url>
 	<url>
-		<loc>/product/床上洗頭板/</loc>
+		<loc>https://5caresupport.pages.dev/product/床上洗頭板/</loc>
 		<lastmod>2026-11-20T03:54:30+00:00</lastmod>
 	</url>
 	<url>
-		<loc>/product/移位板/</loc>
+		<loc>https://5caresupport.pages.dev/product/移位板/</loc>
 		<lastmod>2026-11-20T03:54:19+00:00</lastmod>
 	</url>
 	<url>
-		<loc>/product/居家移位機/</loc>
+		<loc>https://5caresupport.pages.dev/product/居家移位機/</loc>
 		<lastmod>2026-11-20T03:54:09+00:00</lastmod>
 	</url>
 	<url>
-		<loc>/product/洗澡椅/</loc>
+		<loc>https://5caresupport.pages.dev/product/洗澡椅/</loc>
 		<lastmod>2026-11-20T03:53:57+00:00</lastmod>
 	</url>
 	<url>
-		<loc>/product/電動照護床/</loc>
+		<loc>https://5caresupport.pages.dev/product/電動照護床/</loc>
 		<lastmod>2026-11-20T03:53:46+00:00</lastmod>
 	</url>
 	<url>
-		<loc>/product/四腳拐杖/</loc>
+		<loc>https://5caresupport.pages.dev/product/四腳拐杖/</loc>
 		<lastmod>2026-11-20T03:53:36+00:00</lastmod>
 	</url>
 	<url>
-		<loc>/product/帶輪助行器/</loc>
+		<loc>https://5caresupport.pages.dev/product/帶輪助行器/</loc>
 		<lastmod>2026-11-20T03:53:24+00:00</lastmod>
 	</url>
 	<url>
-		<loc>/product/四腳固定式助行器/</loc>
+		<loc>https://5caresupport.pages.dev/product/四腳固定式助行器/</loc>
 		<lastmod>2026-11-20T03:53:13+00:00</lastmod>
 	</url>
 	<url>
-		<loc>/product/高背輪椅/</loc>
+		<loc>https://5caresupport.pages.dev/product/高背輪椅/</loc>
 		<lastmod>2026-11-20T03:53:02+00:00</lastmod>
 	</url>
 	<url>
-		<loc>/product/一般輪椅/</loc>
+		<loc>https://5caresupport.pages.dev/product/一般輪椅/</loc>
 		<lastmod>2026-11-20T03:52:51+00:00</lastmod>
 	</url>
 </urlset>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://5caresupport.pages.dev/page-sitemap.xml</loc>
+    <lastmod>2026-12-19</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://5caresupport.pages.dev/post-sitemap.xml</loc>
+    <lastmod>2026-12-19</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://5caresupport.pages.dev/category-sitemap.xml</loc>
+    <lastmod>2026-12-19</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://5caresupport.pages.dev/product-sitemap.xml</loc>
+    <lastmod>2026-12-19</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://5caresupport.pages.dev/elementor-hf-sitemap.xml</loc>
+    <lastmod>2026-12-19</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://5caresupport.pages.dev/sitemap.xml</loc>
+    <lastmod>2026-12-17</lastmod>
+  </sitemap>
+</sitemapindex>

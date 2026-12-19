@@ -7,7 +7,7 @@ Disallow: /*?*add-to-cart=
 Disallow: /wp-admin/
 Allow: /wp-admin/admin-ajax.php
 
-Sitemap: /sitemap_index.xml
+Sitemap: https://5caresupport.pages.dev/sitemap_index.xml
 
 # BEGIN Elementor Agent Ready
 

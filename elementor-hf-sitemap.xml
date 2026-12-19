@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="/main-sitemap.xsl"?>
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
-		<loc>/elementor-hf/footer/</loc>
+		<loc>https://5caresupport.pages.dev/elementor-hf/footer/</loc>
 		<lastmod>2026-11-17T07:15:11+00:00</lastmod>
 	</url>
 	<url>
-		<loc>/elementor-hf/header/</loc>
+		<loc>https://5caresupport.pages.dev/elementor-hf/header/</loc>
 		<lastmod>2026-11-17T07:14:39+00:00</lastmod>
 	</url>
 </urlset>
