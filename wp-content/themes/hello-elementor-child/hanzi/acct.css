@@ -1,0 +1,17 @@
+.hz2-acct{margin-bottom:22px;border-left:6px solid #46605c;color:#3f2e22}
+.hz2-acct *{box-sizing:border-box}
+.hz2-acct__who{margin:0;font-size:1.15rem;font-weight:800}
+.hz2-acct__tabs{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 4px}
+.hz2-acct__form{margin-top:10px}
+.hz2-acct__row{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;margin-bottom:12px}
+.hz2-acct__f{display:flex;flex-direction:column;gap:6px;min-width:0}
+.hz2-acct__f label{font-weight:700;font-size:1rem}
+.hz2-acct__f input{width:100%;min-width:180px;min-height:50px;padding:8px 14px;font-size:1.15rem;border:2px solid #cdbca3;border-radius:12px;background:#fff;color:#3f2e22}
+.hz2-acct__f input[type=password]{letter-spacing:.5em;max-width:150px;min-width:130px}
+.hz2-acct__f input:focus-visible{outline:3px solid #b5532f;outline-offset:2px}
+.hz2-acct .hz-btn{min-height:48px}
+.hz2-acct__form > .hz-btn{margin-top:4px}
+.hz2-acct__msg{min-height:1.6em;margin:10px 0 0;font-weight:700;color:#8f3d1f}
+.hz2-acct__msg.is-ok{color:#3c4520}
+.hz2-acct__forgot a{color:#8f3d1f;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:520px){.hz2-acct__row{flex-direction:column;align-items:stretch}.hz2-acct__f input,.hz2-acct__f input[type=password]{max-width:none}.hz2-acct__form > .hz-btn,.hz2-acct__tabs .hz-btn{width:100%;justify-content:center}}
